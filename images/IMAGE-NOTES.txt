@@ -1,0 +1,1 @@
+Beyond the Sky website image folder. All image filenames are descriptive and match the references in the HTML pages. Keep these files in this folder.
